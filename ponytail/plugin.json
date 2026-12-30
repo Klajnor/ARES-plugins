@@ -1,0 +1,7 @@
+{
+  "name": "Ponytail",
+  "description": "Lazy senior dev mode (ponytail)",
+  "version": "1.0.0",
+  "command": "ponytail.exe",
+  "timeout_ms": 15000
+}
